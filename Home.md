@@ -1,1 +1,1 @@
-Welcome to the London wiki!
+Nothing will enhance the appearance of your building like new paint or a new decorating scheme will. Painting, plastering, wallpapering or adding other decorative features to your room can be time consuming to do, not to mention the fact that not everyone has the required skills. Don’t struggle trying to perform the work yourself, when we can put you in touch with painters and decorators without cost or obligation instead. If you want to get a handle on decorating costs, you’ve come to the right place.
